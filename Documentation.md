@@ -39,7 +39,6 @@ Welcome to the zeitgeist wiki!
 * [Stackexchange (support)](https://substrate.stackexchange.com/)
 * [A curated list of awesome Substrate projects and resources](https://github.com/substrate-developer-hub/awesome-substrate#readme)
 * [Substrate dev chat in Matrix](https://matrix.to/#/#substratedevs:matrix.org) and [Substrate dev chat in Telegram](https://t.me/substratedevs)
-* [Migrations in the Substrate code base](https://github.com/paritytech/substrate/pulls?q=is%3Apr+label%3AE1-runtimemigration)
 ### Build and interact
 * [Advanced blockchain UI](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fzeitgeist.api.onfinality.io%2Fpublic-ws#/explorer)
 * [Subscan block indexer and processor (Kusama mainnet)](https://zeitgeist.subscan.io/)
@@ -57,6 +56,7 @@ Welcome to the zeitgeist wiki!
 * [Spawn and run tests for ephemeral networks](https://github.com/paritytech/zombienet)
 * [Deterministically build runtimes with srtool-cli](https://github.com/chevdor/srtool-cli)
 * [Create summary of runtimes](https://github.com/chevdor/subwasm)
+* [Migrations in the Substrate code base](https://github.com/paritytech/substrate/pulls?q=is%3Apr+label%3AE1-runtimemigration)
 
 ## Zeitgeist
 * Zeitgeist rust docs: TODO
