@@ -24,6 +24,8 @@ Welcome to the zeitgeist wiki!
 * [Rust reference](https://doc.rust-lang.org/reference/introduction.html)
 * [Rust cookbook](https://rust-lang-nursery.github.io/rust-cookbook/)
 * [Rust by example](https://doc.rust-lang.org/rust-by-example/index.html)
+* [Rust cheatsheet 1](https://cheats.rs/#data-structures)
+* [Rust cheatsheet 2](https://www.programming-idioms.org/cheatsheet/Rust)
 * [Rust standard library](https://doc.rust-lang.org/std/index.html)
 * [Cargo book](https://doc.rust-lang.org/cargo/)
 * [Rust playground (test code snippets)](https://play.rust-lang.org/)
