@@ -17,7 +17,7 @@ Welcome to the zeitgeist wiki!
 * [XCM passing queue (XCMP-queue) implementation](https://github.com/paritytech/cumulus/tree/master/pallets/xcm)
 
 ## Polkadot
-* TODO
+* [The polkadot protocol](https://paritytech.github.io/polkadot/book/)
 
 ## Rust
 * [THE rust book](https://doc.rust-lang.org/stable/book/)
@@ -41,6 +41,8 @@ Welcome to the zeitgeist wiki!
 * [Substrate dev chat in Matrix](https://matrix.to/#/#substratedevs:matrix.org) and [Substrate dev chat in Telegram](https://t.me/substratedevs)
 ### Build and interact
 * [Advanced blockchain UI](https://polkadot.js.org/apps/?rpc=wss%3A%2F%2Fzeitgeist.api.onfinality.io%2Fpublic-ws#/explorer)
+* [Directly interact with Substrate storage](https://www.shawntabrizi.com/substrate/querying-substrate-storage-via-rpc/)
+* [Useful tools for interacting with Substrate chains](https://www.shawntabrizi.com/substrate-js-utilities/)
 * [Subscan block indexer and processor (Kusama mainnet)](https://zeitgeist.subscan.io/)
 * [GraphQL endpoint for Subsquid block indexer and processor (Development)](https://processor.zeitgeist.pm/graphql)
 * [GraphQL endpoint for Subsquid block indexer and processor (Battery Station)](https://processor.bsr.zeitgeist.pm/graphql)
