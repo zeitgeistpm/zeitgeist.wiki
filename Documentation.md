@@ -14,7 +14,7 @@ Welcome to the zeitgeist wiki!
 * [XCM in-depth explanation by Gavin Wood](https://medium.com/polkadot-network/xcm-the-cross-consensus-message-format-3b77b1373392)
 * [XCM format specification](https://github.com/paritytech/xcm-format)
 * [XCM implementation](https://github.com/paritytech/cumulus/tree/master/pallets/xcm)
-* [XCM passing queue (XCMP-queue) implementation](https://github.com/paritytech/cumulus/tree/master/pallets/xcm)
+* [XCM passing queue (XCMP-queue) implementation](https://github.com/paritytech/cumulus/tree/master/pallets/xcmp-queue)
 
 ## Polkadot
 * [The polkadot protocol](https://paritytech.github.io/polkadot/book/)
