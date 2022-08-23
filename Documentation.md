@@ -1,4 +1,9 @@
-Welcome to the zeitgeist wiki!
+Welcome to the Zeitgeist wiki!
+
+To learn more about the Zeitgeist protocol, please visit:
+* [Zeitgeist high level documentation](https://docs.zeitgeist.pm/)
+
+[//]: # (TODO: Add Zeitgeist rust docs)
 
 # Useful links
 ## Parachains
@@ -61,7 +66,3 @@ Welcome to the zeitgeist wiki!
 * [Deterministically build runtimes with srtool-cli](https://github.com/chevdor/srtool-cli)
 * [Create summary of runtimes](https://github.com/chevdor/subwasm)
 * [Migrations in the Substrate code base](https://github.com/paritytech/substrate/pulls?q=is%3Apr+label%3AE1-runtimemigration)
-
-## Zeitgeist
-* Zeitgeist rust docs: TODO
-* [Zeitgeist high level documentation](https://docs.zeitgeist.pm/)
